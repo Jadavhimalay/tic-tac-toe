@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+scores.json
+scores.json.tmp
+.DS_Store
+Thumbs.db

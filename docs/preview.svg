@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="664" viewBox="0 0 440 664"><rect width="440" height="664" rx="20" fill="#101523"/>
+<text x="28" y="43.8" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="28" text-anchor="start" fill="#f7f8ff">Three in a Row</text>
+<text x="412" y="40.2" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="12" text-anchor="end" fill="#69ebcc">NEXT: MEDIUM</text>
+<rect x="28" y="66" width="188" height="40" fill="#69ebcc" rx="12"/>
+<text x="122" y="91.25" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="15" text-anchor="middle" fill="#101523">Vs computer</text>
+<rect x="224" y="66" width="188" height="40" fill="#202a40" rx="12"/>
+<text x="318" y="91.25" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="15" text-anchor="middle" fill="#f7f8ff">Two players</text>
+<text x="88" y="136.9" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#aab9d3">You</text>
+<text x="88" y="166.05" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="23" text-anchor="middle" fill="#69ebcc">3</text>
+<text x="220" y="136.9" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#aab9d3">Ties</text>
+<text x="220" y="166.05" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="23" text-anchor="middle" fill="#f7f8ff">1</text>
+<text x="352" y="136.9" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#aab9d3">Computer</text>
+<text x="352" y="166.05" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="23" text-anchor="middle" fill="#ffb878">2</text>
+<text x="220" y="202.3" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="18" text-anchor="middle" fill="#69ebcc">You won!</text>
+<rect x="44" y="219" width="112" height="112" fill="#164f4d" rx="12"/>
+<circle cx="100" cy="275" r="29" fill="none" stroke="#69ebcc" stroke-width="9"/>
+<rect x="164" y="219" width="112" height="112" fill="#202a40" rx="12"/>
+<path d="M195 300 L245 250" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<path d="M195 250 L245 300" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<rect x="284" y="219" width="112" height="112" fill="#202a40" rx="12"/>
+<path d="M315 300 L365 250" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<path d="M315 250 L365 300" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<rect x="44" y="339" width="112" height="112" fill="#164f4d" rx="12"/>
+<circle cx="100" cy="395" r="29" fill="none" stroke="#69ebcc" stroke-width="9"/>
+<rect x="164" y="339" width="112" height="112" fill="#202a40" rx="12"/>
+<path d="M195 420 L245 370" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<path d="M195 370 L245 420" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<rect x="284" y="339" width="112" height="112" fill="#202a40" rx="12"/>
+<path d="M315 420 L365 370" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<path d="M315 370 L365 420" stroke="#ffb878" stroke-width="9" stroke-linecap="round"/>
+<rect x="44" y="459" width="112" height="112" fill="#164f4d" rx="12"/>
+<circle cx="100" cy="515" r="29" fill="none" stroke="#69ebcc" stroke-width="9"/>
+<rect x="164" y="459" width="112" height="112" fill="#202a40" rx="12"/>
+<circle cx="220" cy="515" r="29" fill="none" stroke="#69ebcc" stroke-width="9"/>
+<rect x="284" y="459" width="112" height="112" fill="#202a40" rx="12"/>
+<text x="340" y="521.65" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="19" text-anchor="middle" fill="#aab9d3">9</text>
+<rect x="44" y="588" width="212" height="42" fill="#69ebcc" rx="12"/>
+<text x="150" y="614.6" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#101523">Play again</text>
+<rect x="264" y="588" width="132" height="42" fill="#202a40" rx="12"/>
+<text x="330" y="613.9" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#f7f8ff">Reset scores</text>
+<text x="220" y="651.2" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="12" text-anchor="middle" fill="#aab9d3">Keys 1-9 to play    /    R for a new round</text>
+<text x="412" y="56" font-family="Arial, sans-serif" font-size="12" fill="#aab9d3" text-anchor="end">Win streak: 3</text>
+</svg>
